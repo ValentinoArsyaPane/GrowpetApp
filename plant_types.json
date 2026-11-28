@@ -1,0 +1,14 @@
+[
+ {"code":"TOMA","name":"Tomat ceri","emoji":"🍅","water_interval_days":1,"harvest_days":70,"repeat_harvest":true,"harvest_signs":["Buah merah merata","Terasa agak empuk saat ditekan lembut"],"verified":false,
+  "weekly_tasks":[{"id":"water","t":"Siram sesuai jadwal"},{"id":"pest","t":"Cek hama di bawah daun"},{"id":"light","t":"Pindahkan ke tempat terang bila perlu"},{"id":"clean","t":"Buang daun kering atau menguning"},{"id":"stem","t":"Cek batang, ikat bila mulai condong"}],
+  "stages":[{"pct":0,"name":"Biji","emoji":"🌰"},{"pct":10,"name":"Tunas","emoji":"🌱"},{"pct":30,"name":"Remaja","emoji":"🌿"},{"pct":55,"name":"Berbunga","emoji":"🌼"},{"pct":80,"name":"Berbuah","emoji":"🍅"},{"pct":100,"name":"Siap panen","emoji":"🧺"}]},
+ {"code":"CABI","name":"Cabai merah","emoji":"🌶️","water_interval_days":1,"harvest_days":100,"repeat_harvest":true,"harvest_signs":["Buah merah penuh","Kulit mengkilap"],"verified":false,
+  "weekly_tasks":[{"id":"water","t":"Siram sesuai jadwal"},{"id":"pest","t":"Cek hama di bawah daun"},{"id":"light","t":"Pindahkan ke tempat terang bila perlu"},{"id":"clean","t":"Buang daun kering atau menguning"},{"id":"bloom","t":"Cek bunga dan calon buah"}],
+  "stages":[{"pct":0,"name":"Biji","emoji":"🌰"},{"pct":10,"name":"Tunas","emoji":"🌱"},{"pct":30,"name":"Remaja","emoji":"🌿"},{"pct":55,"name":"Berbunga","emoji":"🌼"},{"pct":80,"name":"Berbuah","emoji":"🌶️"},{"pct":100,"name":"Siap panen","emoji":"🧺"}]},
+ {"code":"PAKO","name":"Pakcoy","emoji":"🥬","water_interval_days":1,"harvest_days":35,"repeat_harvest":false,"harvest_signs":["Tinggi sekitar 15-20 cm","Daun hijau segar dan rapat"],"verified":false,
+  "weekly_tasks":[{"id":"water","t":"Siram sesuai jadwal"},{"id":"pest","t":"Cek hama di bawah daun"},{"id":"light","t":"Pindahkan ke tempat terang bila perlu"},{"id":"clean","t":"Buang daun kering atau rusak"}],
+  "stages":[{"pct":0,"name":"Biji","emoji":"🌰"},{"pct":15,"name":"Tunas","emoji":"🌱"},{"pct":40,"name":"Daun muda","emoji":"🌿"},{"pct":70,"name":"Daun rimbun","emoji":"🥬"},{"pct":100,"name":"Siap panen","emoji":"🧺"}]},
+ {"code":"AWI","name":"Sawi","emoji":"🥗","water_interval_days":1,"harvest_days":35,"repeat_harvest":false,"harvest_signs":["Daun lebar hijau segar","Belum berbunga"],"verified":false,
+  "weekly_tasks":[{"id":"water","t":"Siram sesuai jadwal"},{"id":"pest","t":"Cek hama di bawah daun"},{"id":"light","t":"Pindahkan ke tempat terang bila perlu"},{"id":"clean","t":"Buang daun kering atau rusak"}],
+  "stages":[{"pct":0,"name":"Biji","emoji":"🌰"},{"pct":15,"name":"Tunas","emoji":"🌱"},{"pct":40,"name":"Daun muda","emoji":"🌿"},{"pct":70,"name":"Daun rimbun","emoji":"🥗"},{"pct":100,"name":"Siap panen","emoji":"🧺"}]}
+]

@@ -1,0 +1,579 @@
+{
+ "checked": "2026-11-28",
+ "refs": {
+  "R1": {
+   "t": "Hama dan Penyakit pada Tanaman Cabai serta Pengendaliannya",
+   "a": "Araz Meilin",
+   "y": 2014,
+   "p": "BPTP Jambi, Balitbangtan, Kementerian Pertanian",
+   "u": "https://repository.pertanian.go.id/bitstream/handle/123456789/10254/14bookcabe.pdf",
+   "k": "Publikasi Kementan",
+   "c": "2026-11-28"
+  },
+  "R2": {
+   "t": "Penyakit Layu Bakteri (leaflet)",
+   "a": "Titiek Yulianti",
+   "y": 2016,
+   "p": "Balai Penelitian Tanaman Pemanis dan Serat, Balitbangtan, Malang",
+   "u": "https://repository.pertanian.go.id/bitstreams/fef07de3-1baf-4868-b017-dfc4943fd4f7/download",
+   "k": "Publikasi Kementan",
+   "c": "2026-11-28"
+  },
+  "R3": {
+   "t": "OPT Utama Tanaman Tomat (leaflet)",
+   "a": "St Nurlela Fauziah (sumber informasi)",
+   "y": null,
+   "p": "Direktorat Perlindungan Hortikultura, Kementerian Pertanian",
+   "u": "https://repository.pertanian.go.id/bitstreams/d8d3ead0-0cdb-4fe8-924a-1f277e7b72cf/download",
+   "k": "Publikasi Kementan",
+   "c": "2026-11-28"
+  },
+  "R4": {
+   "t": "Petunjuk Teknis Budidaya Caisin",
+   "a": "BPTP Gorontalo (bersumber dari Balitsa)",
+   "y": 2016,
+   "p": "BPTP Gorontalo, Balitbangtan, Kementerian Pertanian",
+   "u": "https://repository.pertanian.go.id/bitstreams/e042ac6c-9f67-4964-89f2-d0041a9d4741/download",
+   "k": "Publikasi Kementan",
+   "c": "2026-11-28"
+  },
+  "R5": {
+   "t": "Pengaruh efikasi ekstrak biji pinang dalam mengendalikan ulat daun kubis pada pakcoy",
+   "a": "Rezkiyo Suswando, Djamilah, Eko Suprijono",
+   "y": 2019,
+   "p": "JIPI 21(2): 62-67, Universitas Bengkulu",
+   "u": "https://doi.org/10.31186/jipi.21.2.62-67",
+   "k": "Jurnal ilmiah",
+   "c": "2026-11-28"
+  },
+  "R6": {
+   "t": "Bioaktivitas ekstrak biji bintaro terhadap kutu daun Aphis gossypii Glover dan pengaruhnya terhadap tanaman cabai",
+   "a": "Rial Mustiarif, Djamilah, Nanik Setyowati, Zarkani",
+   "y": 2020,
+   "p": "Jurnal Agro 7(2): 179-192",
+   "u": "https://doi.org/10.15575/8380",
+   "k": "Jurnal ilmiah",
+   "c": "2026-11-28"
+  },
+  "R7": {
+   "t": "Colletotrichum spp. penyebab penyakit antraknosa pada tanaman cabai merah (Capsicum annuum) di Ciapus, Bogor, Jawa Barat",
+   "a": "Wartono, Wawan, D. N. Susilowati, Sukamto, J. Kosasih",
+   "y": 2024,
+   "p": "Al-Kauniyah: Jurnal Biologi 17(1): 81-90",
+   "u": "https://journal.uinjkt.ac.id/kauniyah/article/view/27460/16915",
+   "k": "Jurnal ilmiah",
+   "c": "2026-11-28"
+  }
+ },
+ "guides": [
+  {
+   "id": "kutu-daun",
+   "name": "Kutu daun (afid)",
+   "kind": "Hama",
+   "plants": [
+    "CABI",
+    "TOMA"
+   ],
+   "sym": [
+    "keriting",
+    "kuning"
+   ],
+   "cr": [
+    "R1"
+   ],
+   "ciri": "Kutu kecil bergerombol di pucuk dan bawah daun muda. Daun berbercak, keriting, menguning, kerdil, lalu bisa layu. Serangan berat biasanya di musim kemarau. Kutu juga menularkan virus.",
+   "steps": [
+    {
+     "t": "Periksa pucuk dan bawah daun muda; cari kutu yang bergerombol.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Biarkan musuh alami bekerja: kumbang macan (kepik), laba-laba, larva lalat syrphid, dan belalang sembah memangsa kutu daun.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Insektisida baru dipakai bila populasi tinggi (lebih dari 50 kutu per tanaman muda atau tanaman pindahan), sesuai label produk yang terdaftar.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Catatan: ekstrak nabati hanya menekan sebagian kutu (kematian 59,5-77,6% pada ekstrak biji bintaro), jadi belum bisa jadi andalan.",
+     "r": [
+      "R6"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thrips",
+   "name": "Thrips",
+   "kind": "Hama",
+   "plants": [
+    "CABI",
+    "TOMA"
+   ],
+   "sym": [
+    "bercak",
+    "keriting"
+   ],
+   "cr": [
+    "R1"
+   ],
+   "ciri": "Bercak keperakan di bawah daun muda; daun berubah coklat tembaga, keriting atau keriput. Serangan berat membuat pucuk menggulung dan tanaman kerdil. Thrips juga menularkan virus. Populasi tinggi saat kemarau.",
+   "steps": [
+    {
+     "t": "Potong dan musnahkan bagian tanaman yang terserang; bersihkan gulma di sekitar tanaman.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Pasang perangkap lekat berwarna kuning (anjuran di lahan: 2 buah per 500 m2, dipasang sejak tanaman 2 minggu). Ganti bila sudah penuh thrips.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Mulsa perak dan tanaman perangkap seperti kenikir kuning membantu menekan thrips.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Pestisida baru dipakai bila serangan 15% atau lebih per tanaman contoh, atau cara lain tidak berhasil.",
+     "r": [
+      "R1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tungau",
+   "name": "Tungau",
+   "kind": "Hama",
+   "plants": [
+    "CABI"
+   ],
+   "sym": [
+    "keriting"
+   ],
+   "cr": [
+    "R1"
+   ],
+   "ciri": "Daun muda menebal, berwarna tembaga atau kecokelatan, kaku, melengkung ke bawah, dan keriting. Tunas dan bunga gugur. Berat saat kemarau, sering bersamaan dengan thrips dan kutu daun.",
+   "steps": [
+    {
+     "t": "Cabut bagian tanaman yang terserang lalu musnahkan.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Musuh alami yang disebut sumber: tungau pemangsa Amblyseius cucumeris.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Akarisida terdaftar hanya bila kerusakan daun dan populasi tungau sudah terlihat.",
+     "r": [
+      "R1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kutu-kebul",
+   "name": "Kutu kebul dan virus kuning",
+   "kind": "Hama dan penyakit",
+   "plants": [
+    "CABI",
+    "TOMA"
+   ],
+   "sym": [
+    "kuning",
+    "keriting",
+    "bercak"
+   ],
+   "cr": [
+    "R1",
+    "R3"
+   ],
+   "ciri": "Kutu kebul (serangga putih kecil) membuat bercak nekrotik pada daun dan menularkan virus kuning. Daun menguning, tulang daun menebal, daun menggulung ke atas, tanaman kerdil dan sulit berbuah.",
+   "steps": [
+    {
+     "t": "Pasang perangkap likat kuning untuk menangkap kutu kebul penular virus.",
+     "r": [
+      "R3"
+     ]
+    },
+    {
+     "t": "Cabut dan musnahkan bagian tanaman yang bergejala virus.",
+     "r": [
+      "R3"
+     ]
+    },
+    {
+     "t": "Bersihkan tanaman inang virus seperti ciplukan, terong, dan gulma bunga kancing di sekitar tanaman.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Dukung musuh alami kutu kebul, misalnya kumbang macan Menochilus sexmaculatus dan parasitoid Encarsia.",
+     "r": [
+      "R1",
+      "R3"
+     ]
+    },
+    {
+     "t": "Gunakan benih yang sehat dan bebas hama penyakit.",
+     "r": [
+      "R3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "layu-bakteri",
+   "name": "Layu bakteri",
+   "kind": "Penyakit",
+   "plants": [
+    "TOMA",
+    "CABI"
+   ],
+   "sym": [
+    "layu",
+    "kuning"
+   ],
+   "cr": [
+    "R2",
+    "R1"
+   ],
+   "ciri": "Awalnya 1-2 daun layu saat panas lalu segar lagi di sore hari, kemudian seluruh tanaman layu cepat padahal daun masih hijau (kadang sedikit kuning). Batang yang dibelah mengeluarkan lendir putih keruh. Penyakit ini sulit dikendalikan.",
+   "steps": [
+    {
+     "t": "Cabut dan musnahkan tanaman yang sakit agar tidak jadi sumber penularan.",
+     "r": [
+      "R2",
+      "R1"
+     ]
+    },
+    {
+     "t": "Bakteri bertahan lama di tanah dan sisa tanaman sakit, jadi jangan pakai ulang media tanam dari tanaman yang terserang.",
+     "r": [
+      "R2"
+     ]
+    },
+    {
+     "t": "Pakai bibit sehat dan bebas penyakit; sterilkan media semai bila perlu.",
+     "r": [
+      "R2"
+     ]
+    },
+    {
+     "t": "Bersihkan gulma dan kendalikan nematoda. Bakteri masuk lewat luka akar atau luka dari alat kebun, jadi hindari melukai akar dan bersihkan alat.",
+     "r": [
+      "R2"
+     ]
+    },
+    {
+     "t": "Hindari menanam tomat, cabai, terong, atau kentang berturut-turut di tempat yang sama; selingi dengan tanaman non-Solanaceae.",
+     "r": [
+      "R2"
+     ]
+    },
+    {
+     "t": "Cendawan antagonis Trichoderma spp. dan Gliocladium spp. dianjurkan bersama pupuk dasar. Bakterisida hanya pilihan terakhir.",
+     "r": [
+      "R1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "layu-fusarium",
+   "name": "Layu fusarium",
+   "kind": "Penyakit",
+   "plants": [
+    "CABI",
+    "TOMA"
+   ],
+   "sym": [
+    "layu",
+    "kuning"
+   ],
+   "cr": [
+    "R1",
+    "R3"
+   ],
+   "ciri": "Daun layu dan menguning mulai dari bagian bawah lalu merambat ke atas. Akar dan batang berwarna coklat, dan ada hifa atau spora putih seperti kapas pada luka infeksi.",
+   "steps": [
+    {
+     "t": "Cabut dan musnahkan tanaman yang terserang.",
+     "r": [
+      "R1",
+      "R3"
+     ]
+    },
+    {
+     "t": "Perbaiki drainase agar media tidak tergenang.",
+     "r": [
+      "R3"
+     ]
+    },
+    {
+     "t": "Pakai benih sehat; cendawan antagonis Trichoderma spp. dan Gliocladium spp. dianjurkan.",
+     "r": [
+      "R1",
+      "R3"
+     ]
+    },
+    {
+     "t": "Fungisida sesuai anjuran hanya sebagai pilihan terakhir.",
+     "r": [
+      "R1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antraknosa",
+   "name": "Antraknosa (patek)",
+   "kind": "Penyakit",
+   "plants": [
+    "CABI"
+   ],
+   "sym": [
+    "buah"
+   ],
+   "cr": [
+    "R1",
+    "R7"
+   ],
+   "ciri": "Bercak mengilap, sedikit cekung dan berair pada buah muda maupun matang (hitam, oranye, atau coklat). Bercak melebar membentuk lingkaran berlapis, lalu buah membusuk dan mengering. Meledak saat musim hujan, menyebar lewat percikan air, dan bisa terbawa benih.",
+   "steps": [
+    {
+     "t": "Petik dan musnahkan buah yang sakit; bersihkan tanaman dan lahan yang terserang agar tidak menyebar.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Pakai benih sehat dan tahan penyakit, karena jamur ini bisa terbawa benih.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Hindari alat semprot, atau buang bagian yang sakit lebih dulu sebelum menyemprot.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Fungisida sesuai anjuran hanya sebagai pilihan terakhir.",
+     "r": [
+      "R1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bercak-cercospora",
+   "name": "Bercak daun Cercospora",
+   "kind": "Penyakit",
+   "plants": [
+    "CABI"
+   ],
+   "sym": [
+    "bercak",
+    "bolong"
+   ],
+   "cr": [
+    "R1"
+   ],
+   "ciri": "Bercak bulat coklat dengan pusat pucat sampai putih dan tepi lebih gelap; bercak tua bisa berlubang. Daun layu dan rontok. Berkembang saat hujan terus-menerus.",
+   "steps": [
+    {
+     "t": "Musnahkan sisa tanaman yang terinfeksi.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Tanam bibit bebas patogen di media yang tidak terkontaminasi.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Perbaiki drainase; waktu tanam yang tepat adalah musim kemarau dengan pengairan baik.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Fungisida terdaftar dipakai secara bijak bila perlu.",
+     "r": [
+      "R1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hawar-tomat",
+   "name": "Hawar daun (busuk daun) tomat",
+   "kind": "Penyakit",
+   "plants": [
+    "TOMA"
+   ],
+   "sym": [
+    "bercak",
+    "buah"
+   ],
+   "cr": [
+    "R3"
+   ],
+   "ciri": "Bercak hitam kecoklatan atau keunguan pada daun, tangkai, atau batang. Saat lembap bercak cepat meluas dan bisa mematikan tanaman. Pada buah muncul bercak hijau kelabu yang basah dan meluas tak beraturan.",
+   "steps": [
+    {
+     "t": "Pakai benih sehat yang bebas hama penyakit.",
+     "r": [
+      "R3"
+     ]
+    },
+    {
+     "t": "Beri pupuk berimbang dan hindari pupuk nitrogen (N) berlebih.",
+     "r": [
+      "R3"
+     ]
+    },
+    {
+     "t": "Cabut tanaman yang menunjukkan gejala hawar daun.",
+     "r": [
+      "R3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lalat-buah",
+   "name": "Lalat buah",
+   "kind": "Hama",
+   "plants": [
+    "CABI"
+   ],
+   "sym": [
+    "buah"
+   ],
+   "cr": [
+    "R1"
+   ],
+   "ciri": "Titik hitam di pangkal buah tempat lalat bertelur. Larva merusak dari dalam: buah menguning pucat, membusuk, lalu jatuh. Berat saat musim hujan.",
+   "steps": [
+    {
+     "t": "Musnahkan buah yang terserang.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Bungkus buah agar lalat tidak bisa bertelur.",
+     "r": [
+      "R1"
+     ]
+    },
+    {
+     "t": "Perangkap atraktan metil eugenol 1 ml per perangkap (anjuran lahan: 40 perangkap per ha, dipasang sejak tanaman 2 minggu, atraktan diganti tiap 2 minggu).",
+     "r": [
+      "R1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "penggorok",
+   "name": "Lalat penggorok daun",
+   "kind": "Hama",
+   "plants": [
+    "TOMA"
+   ],
+   "sym": [
+    "bercak"
+   ],
+   "cr": [
+    "R3"
+   ],
+   "ciri": "Bintik putih akibat tusukan lalat dan alur berkelok (liang korokan larva) pada daun. Serangan berat membuat daun mengering.",
+   "steps": [
+    {
+     "t": "Pasang perangkap likat kuning untuk menangkap lalat dewasa.",
+     "r": [
+      "R3"
+     ]
+    },
+    {
+     "t": "Musnahkan bagian daun yang menunjukkan gejala korokan.",
+     "r": [
+      "R3"
+     ]
+    },
+    {
+     "t": "Musuh alami yang disebut sumber: parasitoid Opius spp.",
+     "r": [
+      "R3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ulat-kubis",
+   "name": "Ulat daun kubis (Plutella)",
+   "kind": "Hama",
+   "plants": [
+    "PAKO",
+    "AWI"
+   ],
+   "sym": [
+    "bolong"
+   ],
+   "cr": [
+    "R4",
+    "R5"
+   ],
+   "ciri": "Hama utama sawi dan pakcoy. Larvanya memakan daun hingga bolong-bolong dan dapat menurunkan hasil sampai 85%. Pakcoy juga diserang ulat tanah dan ulat grayak.",
+   "steps": [
+    {
+     "t": "Jaga sanitasi dan drainase yang baik untuk mencegah hama dan penyakit.",
+     "r": [
+      "R4"
+     ]
+    },
+    {
+     "t": "Parasitoid Diadegma semiclausum termasuk cara pengendalian yang dianjurkan untuk Plutella.",
+     "r": [
+      "R4"
+     ]
+    },
+    {
+     "t": "Pestisida nabati dan biopestisida adalah pilihan pengendalian; pilih jenis, dosis, dan waktu semprot dengan benar.",
+     "r": [
+      "R4"
+     ]
+    },
+    {
+     "t": "Studi pada pakcoy: ekstrak biji pinang muda (60%) mematikan 72,5% larva dan menurunkan serangan, tetapi efeknya turun setelah hari ketiga dan perlu diulang. Ini belum resep rumahan.",
+     "r": [
+      "R5"
+     ]
+    }
+   ]
+  }
+ ]
+}
